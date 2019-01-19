@@ -1,4 +1,5 @@
-* [Документация клиента Эшелон](/Task-for-analyst-technical-writer/wiki#Документация-клиента-Эшелон)
-  * мменю 2.1
+* [Документация клиента Эшелон](/irindescence/Task-for-analyst-technical-writer/wiki)
+* [/irindescence/Task-for-analyst-technical-writer/wiki/Обзор-возможностей](Обзор возможностей)  
+* меню 2.1
   * меню 2.2
 * меню 3
