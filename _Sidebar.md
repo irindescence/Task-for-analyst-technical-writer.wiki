@@ -10,7 +10,8 @@
   * [EchelonTask](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#echelontask)
   * [EchelonTaskOptions](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#echelontaskoptions)
   * [EchelonRetry](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#echelonretry)
-  * [TakeAsync](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#takeasync)
+  * [TakeAsync](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#echelontakeresult)
+  * [EchelonTakeResult](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#takeasync)
   * [IEchelonTaskHandle](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#iechelontaskhandle)
   * [EchelonTaskMeta](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#echelontaskmeta)
 
