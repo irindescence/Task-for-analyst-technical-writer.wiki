@@ -1,5 +1,4 @@
 * [Документация клиента Эшелон](/irindescence/Task-for-analyst-technical-writer/wiki)
-* [Обзор возможностей](/irindescence/Task-for-analyst-technical-writer/wiki/Обзор-возможностей) 
   * [Очередь задач](/irindescence/Task-for-analyst-technical-writer/wiki/Принцип-работы-очереди-задач#Принцип-работы-очереди-задач)
   * [Стратегии выполнения](/irindescence/Task-for-analyst-technical-writer/wiki/Принцип-работы-очереди-задач#Принцип-работы-стратегий-выполнения)
 * [Порядок работы](/irindescence/Task-for-analyst-technical-writer/wiki/Порядок-работы)
@@ -14,8 +13,6 @@
   * [EchelonTakeResult](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#echelontakeresult)
   * [IEchelonTaskHandle](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#iechelontaskhandle)
   * [EchelonTaskMeta](/irindescence/Task-for-analyst-technical-writer/wiki/Техническая-документация#echelontaskmeta)
-
-
 
 ***
 
